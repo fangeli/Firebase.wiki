@@ -1,4 +1,4 @@
-Vediamo come avviene la notifica con Firebase dove gli attori sono i seguenti
+Attori:
 * Device con app SM: è l'app che crea il messaggio che deve essere notificato
 * Cillab: applicativo  a cui arriva il messaggio
 * App Server Push4Hello: l'applicazione in ascolto su "Cillab"; quando il messaggio arriva a "Cillab", "App Server Push4Hello" viene notificata. "App Server Push4Hello" ricevuto il messaggio, lo notifica a "Firebase"
